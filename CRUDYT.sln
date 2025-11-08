@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CRUDYT", "CRUDYT.csproj", "{9F49A2D9-E86D-4090-9241-C201CFC45ABD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9F49A2D9-E86D-4090-9241-C201CFC45ABD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F49A2D9-E86D-4090-9241-C201CFC45ABD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F49A2D9-E86D-4090-9241-C201CFC45ABD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F49A2D9-E86D-4090-9241-C201CFC45ABD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D92EE1D9-A271-4406-BD5E-67020D6E8500}
+	EndGlobalSection
+EndGlobal
